@@ -22,12 +22,12 @@ RUN apk upgrade --no-cache \
     liblzf=3.6-r1 \
     lrzip=0.660-r0 \
     lz4=1.10.0-r1 \
-    py3-pip=26.1.2-r0 \
+    py3-pip=26.1.2-r1 \
     python3=3.14.10-r2 \
     tar=1.35-r5 \
     xz=5.8.4-r0 \
     zip=3.0-r13 \
-    zstd=1.5.7-r2 \
+    zstd=1.6.0-r1 \
     zutils=1.15-r0 \
     && apk cache --no-cache clean \
     && rm -rf /var/cache/apk/*
