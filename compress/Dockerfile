@@ -25,7 +25,7 @@ RUN apk upgrade --no-cache \
     py3-pip=26.1.2-r1 \
     python3=3.14.10-r2 \
     tar=1.35-r5 \
-    xz=5.8.4-r0 \
+    xz=5.8.5-r0 \
     zip=3.0-r13 \
     zstd=1.6.0-r1 \
     zutils=1.15-r0 \
