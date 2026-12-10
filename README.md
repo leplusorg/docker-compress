@@ -3,11 +3,11 @@
 Multi-platform Docker container with utilities to compress/decompress data (`zip`, `gzip`, `7zip`, `bzip2`, `lz4`, `xz`...).
 
 [![Dockerfile](https://img.shields.io/badge/GitHub-Dockerfile-blue)](compress/Dockerfile)
-[![Docker Build](https://github.com/leplusorg/docker-compress/workflows/Docker/badge.svg)](https://github.com/leplusorg/docker-compress/actions?query=workflow:"Docker")
+[![Docker Build](https://github.com/leplusorg/docker-compress/actions/workflows/docker-build-push.yml/badge.svg?branch=main)](https://github.com/leplusorg/docker-compress/actions?query=workflow:"Docker"+branch:main)
 [![Docker Stars](https://img.shields.io/docker/stars/leplusorg/compress)](https://hub.docker.com/r/leplusorg/compress)
 [![Docker Pulls](https://img.shields.io/docker/pulls/leplusorg/compress)](https://hub.docker.com/r/leplusorg/compress)
 [![Docker Version](https://img.shields.io/github/v/release/leplusorg/docker-compress?sort=semver)](https://hub.docker.com/r/leplusorg/compress)
-[![OpenSSF Best Practices](https://bestpractices.coreinfrastructure.org/projects/10082/badge)](https://bestpractices.coreinfrastructure.org/projects/10082)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/10082/badge)](https://www.bestpractices.dev/projects/10082)
 [![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/leplusorg/docker-compress/badge)](https://securityscorecards.dev/viewer/?uri=github.com/leplusorg/docker-compress)
 
 ## Example without using the filesystem
