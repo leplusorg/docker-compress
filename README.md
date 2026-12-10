@@ -6,7 +6,7 @@ Multi-platform Docker container with utilities to compress/decompress data (`zip
 [![Docker Build](https://github.com/leplusorg/docker-compress/workflows/Docker/badge.svg)](https://github.com/leplusorg/docker-compress/actions?query=workflow:"Docker")
 [![Docker Stars](https://img.shields.io/docker/stars/leplusorg/compress)](https://hub.docker.com/r/leplusorg/compress)
 [![Docker Pulls](https://img.shields.io/docker/pulls/leplusorg/compress)](https://hub.docker.com/r/leplusorg/compress)
-[![Docker Version](https://img.shields.io/docker/v/leplusorg/compress?sort=semver)](https://hub.docker.com/r/leplusorg/compress)
+[![Docker Version](https://img.shields.io/github/v/release/leplusorg/docker-compress?sort=semver)](https://hub.docker.com/r/leplusorg/compress)
 [![OpenSSF Best Practices](https://bestpractices.coreinfrastructure.org/projects/10082/badge)](https://bestpractices.coreinfrastructure.org/projects/10082)
 [![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/leplusorg/docker-compress/badge)](https://securityscorecards.dev/viewer/?uri=github.com/leplusorg/docker-compress)
 
