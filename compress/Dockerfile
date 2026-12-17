@@ -16,7 +16,7 @@ RUN apk upgrade --no-cache \
     7zip=26.06-r0 \
     bzip2=1.0.8-r6 \
     coreutils=9.11-r3 \
-    curl=8.23.0-r0 \
+    curl=8.24.0-r0 \
     git=2.56.1-r0 \
     gzip=1.15-r0 \
     liblzf=3.6-r1 \
