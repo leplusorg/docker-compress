@@ -28,7 +28,7 @@ RUN apk upgrade --no-cache \
     xz=5.8.5-r0 \
     zip=3.0-r13 \
     zstd=1.6.0-r1 \
-    zutils=1.15-r0 \
+    zutils=1.16-r0 \
     && apk cache --no-cache clean \
     && rm -rf /var/cache/apk/*
 
