@@ -1,6 +1,8 @@
 # Compress
 
-Multi-platform Docker container with utilities to compress/decompress data (`zip`, `gzip`, `7zip`, `bzip2`, `lz4`, `xz`...).
+Multi-platform Docker image and GitHub Action with utilities to compress/decompress data and archives (`zip`, `gzip`, `7zip`, `bzip2`, `lz4`, `xz`, `zstd`, `tar`...).
+
+Use it as a [GitHub Action](#use-as-a-github-action) or as a [Docker image](https://hub.docker.com/r/leplusorg/compress).
 
 [![Dockerfile](https://img.shields.io/badge/GitHub-Dockerfile-blue)](compress/Dockerfile)
 [![Docker Build](https://github.com/leplusorg/docker-compress/actions/workflows/docker-build-push.yml/badge.svg?branch=main)](https://github.com/leplusorg/docker-compress/actions?query=workflow:"Docker"+branch:main)
