@@ -5,6 +5,7 @@ Multi-platform Docker image and GitHub Action with utilities to compress/decompr
 Use it as a [GitHub Action](#use-as-a-github-action) or as a [Docker image](https://hub.docker.com/r/leplusorg/compress).
 
 [![Dockerfile](https://img.shields.io/badge/GitHub-Dockerfile-blue)](compress/Dockerfile)
+[![GitHub Marketplace](https://img.shields.io/badge/GitHub-Marketplace-blue)](https://github.com/marketplace/actions/compression-tools)
 [![Docker Build](https://github.com/leplusorg/docker-compress/actions/workflows/docker-build-push.yml/badge.svg?branch=main)](https://github.com/leplusorg/docker-compress/actions?query=workflow:"Docker"+branch:main)
 [![Action Test](https://github.com/leplusorg/docker-compress/actions/workflows/action-test.yml/badge.svg?branch=main)](https://github.com/leplusorg/docker-compress/actions?query=workflow:"Action%20Test"+branch:main)
 [![Docker Stars](https://img.shields.io/docker/stars/leplusorg/compress)](https://hub.docker.com/r/leplusorg/compress)
