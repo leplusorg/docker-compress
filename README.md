@@ -5,6 +5,7 @@ Multi-platform Docker image and GitHub Action with utilities to compress/decompr
 Use it as a [GitHub Action](#use-as-a-github-action) or as a [Docker image](https://hub.docker.com/r/leplusorg/compress).
 
 [![Dockerfile](https://img.shields.io/badge/GitHub-Dockerfile-blue)](compress/Dockerfile)
+[![GitHub Marketplace](https://img.shields.io/badge/GitHub-Marketplace-blue)](https://github.com/marketplace/actions/compression-tools)
 [![Docker Build](https://github.com/leplusorg/docker-compress/actions/workflows/docker-build-push.yml/badge.svg?branch=main)](https://github.com/leplusorg/docker-compress/actions?query=workflow:"Docker"+branch:main)
 [![Action Test](https://github.com/leplusorg/docker-compress/actions/workflows/action-test.yml/badge.svg?branch=main)](https://github.com/leplusorg/docker-compress/actions?query=workflow:"Action%20Test"+branch:main)
 [![Docker Stars](https://img.shields.io/docker/stars/leplusorg/compress)](https://hub.docker.com/r/leplusorg/compress)
@@ -72,7 +73,7 @@ jobs:
           # could read it from the mounted workspace.
           persist-credentials: false
       - name: Create an archive
-        uses: leplusorg/docker-compress@v3.25.0
+        uses: leplusorg/docker-compress@0a2c3d655676353ca9f976cc8981a7022b63b945 # v3.25.0
         with:
           args: zip -r output.zip docs
 ```
@@ -93,7 +94,7 @@ its output, enable it explicitly:
 
 ```yaml
 - name: Create an archive
-  uses: leplusorg/docker-compress@v3.25.0
+  uses: leplusorg/docker-compress@0a2c3d655676353ca9f976cc8981a7022b63b945 # v3.25.0
   with:
     network: default
     args: zip -r output.zip docs
@@ -117,15 +118,15 @@ can keep the token out of reach in either of these ways:
 ### Choosing the version
 
 The action runs the `leplusorg/compress` image matching the release you pin it
-to: `leplusorg/docker-compress@v3.25.0` runs image
-`leplusorg/compress:3.25.0`. The action reads the version from its own code
-(the base image version in [`compress/Dockerfile`](compress/Dockerfile), which
-is also what names each release), so pinning to the release's full commit SHA
-works the same way and is the safest option, since a SHA cannot be moved like
-a tag can:
+to: `leplusorg/docker-compress@v3.25.0` runs image `leplusorg/compress:3.25.0`.
+The action reads the version from its own code (the base image version in
+[`compress/Dockerfile`](compress/Dockerfile), which is also what names each
+release), so pinning to the release's full commit SHA works the same way and is
+the safest option, since a SHA cannot be moved like a tag can. That is the form
+the examples above use:
 
 ```yaml
-- uses: leplusorg/docker-compress@<full commit SHA of the release> # v3.25.0
+- uses: leplusorg/docker-compress@0a2c3d655676353ca9f976cc8981a7022b63b945 # v3.25.0
 ```
 
 Because the image version, the GitHub release and the Git tag are always the
