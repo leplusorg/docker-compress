@@ -64,7 +64,7 @@ jobs:
           IFS=$'\n\t'
           printf 'Hello World\n' > input.txt
       - name: Run a command with the published action
-        uses: leplusorg/docker-compress@v3.25.0
+        uses: leplusorg/docker-compress@v2027.1.0
         with:
           args: gzip -k input.txt
       - name: Check that the output was produced
@@ -74,7 +74,7 @@ jobs:
           IFS=$'\n\t'
           gzip -dc input.txt.gz | grep -q 'Hello World'
       - name: Check that the container has no network by default
-        uses: leplusorg/docker-compress@v3.25.0
+        uses: leplusorg/docker-compress@v2027.1.0
         with:
           # With "--network none" the routing table is empty (header only).
           args: test "$(wc -l < /proc/net/route)" -eq 1
