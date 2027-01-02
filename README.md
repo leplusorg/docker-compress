@@ -73,7 +73,7 @@ jobs:
           # could read it from the mounted workspace.
           persist-credentials: false
       - name: Create an archive
-        uses: leplusorg/docker-compress@0a2c3d655676353ca9f976cc8981a7022b63b945 # v3.25.0
+        uses: leplusorg/docker-compress@18c0771d4a5520389f373d0a1e953d4ff9d4098f # v2027.1.0
         with:
           args: zip -r output.zip docs
 ```
@@ -94,7 +94,7 @@ its output, enable it explicitly:
 
 ```yaml
 - name: Create an archive
-  uses: leplusorg/docker-compress@0a2c3d655676353ca9f976cc8981a7022b63b945 # v3.25.0
+  uses: leplusorg/docker-compress@18c0771d4a5520389f373d0a1e953d4ff9d4098f # v2027.1.0
   with:
     network: default
     args: zip -r output.zip docs
@@ -126,13 +126,13 @@ option, since a SHA cannot be moved like a tag can. That is the form the
 examples above use:
 
 ```yaml
-- uses: leplusorg/docker-compress@0a2c3d655676353ca9f976cc8981a7022b63b945 # v3.25.0
+- uses: leplusorg/docker-compress@18c0771d4a5520389f373d0a1e953d4ff9d4098f # v2027.1.0
 ```
 
 Because the image version, the GitHub release and the Git tag are always the
 same value, pinning the action gives you a reproducible tool set without any
 extra configuration, and Dependabot or Renovate can update the pin (using the
-trailing `# v3.25.0` comment) with nothing else to keep in sync.
+trailing `# v2027.1.0` comment) with nothing else to keep in sync.
 
 Versions are calendar versions, `YYYY.M.PATCH`: the image is released every
 month with the package updates merged since the previous release, and the patch
